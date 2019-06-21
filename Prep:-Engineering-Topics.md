@@ -1,0 +1,3 @@
+The best way to solve a problem is to first understand the problem. Most programmers goes straight to coding right away without fully understanding the problem. Another way to solve a problem would be to simplify the problem to it's most basic form, then keep on advancing with the problems as you solve the basic ones.
+
+I think everyone should use the measure twice and cut once tactic, and at least spend 70% of the time understanding the problem, then executing the code. Most programmers worry about the syntax, and not the concepts.

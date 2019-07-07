@@ -5,7 +5,7 @@
 * Horizontal scaling is difficult; Vertical scaling is possible
 * Limitation for lots of read and write queries per second
 
-**# NoSQL**
+**# **NoSQL**
 * Scheme-less
 * No (or very few) relations
 * Data typically merged/ nested in a few collections

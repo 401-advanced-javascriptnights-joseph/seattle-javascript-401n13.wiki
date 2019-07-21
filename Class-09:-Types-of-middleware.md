@@ -24,4 +24,4 @@ Aggregate middleware is for MyModel.aggregate(). Aggregate middleware executes w
 * aggregate
 
 Model middleware is supported for the following model functions. In model middleware functions, this refers to the model.
-*insertMany
+* insertMany

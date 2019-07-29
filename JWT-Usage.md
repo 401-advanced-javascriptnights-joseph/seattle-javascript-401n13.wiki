@@ -1,0 +1,15 @@
+Usage
+jwt.sign(payload, secretOrPrivateKey, [options, callback])
+(Asynchronous) If a callback is supplied, the callback is called with the err or the JWT.
+
+(Synchronous) Returns the JsonWebToken as string
+
+payload could be an object literal, buffer or string representing valid JSON.
+
+Please note that exp or any other claim is only set if the payload is an object literal. Buffer or string payloads are not checked for JSON validity.
+
+If payload is not a buffer or a string, it will be coerced into a string using JSON.stringify.
+
+secretOrPrivateKey is a string, buffer, or object containing either the secret for HMAC algorithms or the PEM encoded private key for RSA and ECDSA. In case of a private key with passphrase an object { key, passphrase } can be used (based on crypto documentation), in this case be sure you pass the algorithm option.
+
+https://www.npmjs.com/package/jsonwebtoken

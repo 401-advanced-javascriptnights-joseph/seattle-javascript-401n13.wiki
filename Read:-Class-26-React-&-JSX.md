@@ -17,5 +17,5 @@
 
 souce: https://www.w3schools.com/whatis/whatis_react.asp
 
-REACT cheat sheets: https://devhints.io/react / https://reactcheatsheet.com/
-SASS cheat sheet: https://devhints.io/sass
+* REACT cheat sheets: https://devhints.io/react / https://reactcheatsheet.com/
+* SASS cheat sheet: https://devhints.io/sass

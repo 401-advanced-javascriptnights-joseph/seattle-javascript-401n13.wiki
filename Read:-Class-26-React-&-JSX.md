@@ -10,9 +10,9 @@
 * React components are JavaScript functions.
 * React can also use ES6 classes to create components.
 * To create a Create React App run the following code on your terminal
-    * npx create-react-app react-tutorial
+    * `npx create-react-app react-tutorial`
     * Make sure you have Node.js 5.2 or higher. Otherwise you must install npx `npm i npx`
     * Start one folder up from where you want your application to stay
-        * EXAMPLE: C:\Users\myUser>npx create-react-app react-tutorial
+        * EXAMPLE: `C:\Users\myUser>npx create-react-app react-tutorial`
 
 https://www.w3schools.com/whatis/whatis_react.asp

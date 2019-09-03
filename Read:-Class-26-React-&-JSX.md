@@ -15,4 +15,7 @@
     * Start one folder up from where you want your application to stay
         * EXAMPLE: `C:\Users\myUser>npx create-react-app react-tutorial`
 
-https://www.w3schools.com/whatis/whatis_react.asp
+souce: https://www.w3schools.com/whatis/whatis_react.asp
+
+REACT cheat sheets: https://devhints.io/react / https://reactcheatsheet.com/
+SASS cheat sheet: https://devhints.io/sass

@@ -2,7 +2,7 @@
 *  Babel is a JavaScript compiler that can translate markup or programming languages into JavaScript.
     * <script type="text/babel"> is needed for using Babel.
 * JavaScript XML (JSX) is an extension to JS.
-    * EXAMPLE: const element = <h1>Hello World!</h1>
+    * EXAMPLE: `const element = <h1>Hello World!</h1>`
 * The method ReactDom.render() is used to render (display) HTML elements.
 * Expressions can be used in JSX by wrapping them in curly {} braces.
 * React applications are usually built around a single HTML element, which is called root node (root element)

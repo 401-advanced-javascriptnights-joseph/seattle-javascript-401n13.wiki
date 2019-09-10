@@ -8,4 +8,4 @@
 
 Resources:
 * [setState()](https://css-tricks.com/understanding-react-setstate/)
-* https://reactjs.org/docs/components-and-props.html
+* [components and props](https://reactjs.org/docs/components-and-props.html)

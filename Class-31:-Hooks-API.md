@@ -2,7 +2,7 @@
 * Make classes more like functions
 * Makes functions a little bit easier 
 * nested functions
-* `Import React, { useState, useEffect } from "react"`
+* `Import React, { useState, useEffect, useReducer } from "react"`
 * `export default function functionNameHere(props)`
 * `useState()` - default value; whatever is passed in
 * `useEffect()` - when something changes, do something
@@ -12,3 +12,4 @@
 * Hooks uses "getters" and "setters"
       * EXAMPLE: `const [firstName, setFirstName] = useState("John")`  //firstName --> getter & setFirstName --> setter
       * EXAMPLE: `const [windowWidth, setWindowWidth] = useState(window.outerWidth)`
+* dispatch - do the thing depending on which switch case it's going to hit

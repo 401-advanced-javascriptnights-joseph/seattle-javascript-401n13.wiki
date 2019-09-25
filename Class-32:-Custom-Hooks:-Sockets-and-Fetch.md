@@ -1,20 +1,7 @@
-Example of a simple hook utilizing useState & useEffect:
+### Custom Hooks
 
-::import React, { Component, useState, useEffect } from 'react';
+* Building your own Hooks lets you extract component logic into reusable functions.
+* A custom Hook is a JavaScript function whose name starts with ”use” and that may call other Hooks. 
+* You can write custom Hooks that cover a wide range of use cases like form handling, animation, declarative subscriptions, timers, and many more.
 
-::function Counter() {
-  ::const [count, setCount] = useState(0);
-  ::const incrementCount = () => setCount(count + 1);
-  ::useEffect(() => {
-    ::document.title = `You clicked ${count} times`
-  ::});
-
-  ::return (
-    ::<div>
-      ::<p>You clicked {count} times</p>
-      ::<button onClick={incrementCount}>Click me</button>
-    ::</div>
-  ::)
-::}
-
-export default Counter;`
+https://reactjs.org/docs/hooks-custom.html

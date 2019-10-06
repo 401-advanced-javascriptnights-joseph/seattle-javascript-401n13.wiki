@@ -1,6 +1,6 @@
 ## ### Composing the Dumb Components
 
-### <Input />
+### `<Input />`
 * The <Input /> component displays a one-line input field. The input type could be either text or number. Let's have a look at the props that we need to create an <Input /> component.
 * type — The type prop determines whether the input field rendered is of type, text, or number. For instance, if the value of type is equal to number, then <input type="number" /> will be rendered. Otherwise, <input type="text" /> gets rendered.
 * title — The value of the title prop will be displayed as a label of that particular field.

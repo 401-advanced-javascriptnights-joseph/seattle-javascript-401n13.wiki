@@ -1,14 +1,14 @@
-**### Actions**
+### Actions
 
-***  An action informing the reducers that the request began.**
+* An action informing the reducers that the request began.
 
 The reducers may handle this action by toggling an isFetching flag in the state. This way the UI knows it's time to show a spinner.
 
-***  An action informing the reducers that the request finished successfully.**
+* An action informing the reducers that the request finished successfully.
 
 The reducers may handle this action by merging the new data into the state they manage and resetting isFetching. The UI would hide the spinner, and display the fetched data.
 
-***  An action informing the reducers that the request failed.**
+* An action informing the reducers that the request failed.
 
 The reducers may handle this action by resetting isFetching. Additionally, some reducers may want to store the error message so the UI can display it.
 

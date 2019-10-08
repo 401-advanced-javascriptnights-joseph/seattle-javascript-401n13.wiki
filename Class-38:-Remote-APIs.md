@@ -16,3 +16,5 @@ The reducers may handle this action by merging the new data into the state they 
 
 The reducers may handle this action by resetting isFetching. Additionally, some reducers may want to store the error message so the UI can display it.
 
+https://redux.js.org/advanced/async-actions
+

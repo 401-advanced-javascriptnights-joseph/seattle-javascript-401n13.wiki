@@ -1,4 +1,4 @@
-## ### Composing the Dumb Components
+### Composing the Dumb Components
 
 ### `<Input />`
 * The input component displays a one-line input field. The input type could be either text or number. Let's have a look at the props that we need to create an <Input /> component.

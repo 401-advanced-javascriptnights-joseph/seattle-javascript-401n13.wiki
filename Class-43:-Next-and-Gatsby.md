@@ -6,5 +6,5 @@
 * Have an awesome developer experience.
 
 Resources:
-* ![Next](https://nextjs.org/)
+* [Next](https://nextjs.org/)
 
